@@ -10,7 +10,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 1,
+   "execution_count": 4,
    "id": "0b9ae556-5dcf-4203-81ef-b286411cf698",
    "metadata": {},
    "outputs": [],
@@ -23,7 +23,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 2,
+   "execution_count": 5,
    "id": "afd9b1f9-3b80-48af-9dc8-cc9eed63fb20",
    "metadata": {},
    "outputs": [],
@@ -33,7 +33,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 3,
+   "execution_count": 6,
    "id": "d9ae89da-d258-4a30-829f-cb6925315e53",
    "metadata": {},
    "outputs": [
@@ -70,7 +70,7 @@
        "dtype: int64"
       ]
      },
-     "execution_count": 3,
+     "execution_count": 6,
      "metadata": {},
      "output_type": "execute_result"
     }
@@ -82,7 +82,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 4,
+   "execution_count": 7,
    "id": "901244a9-56f2-43b2-93fb-7f0b73a523e9",
    "metadata": {},
    "outputs": [
@@ -100,7 +100,7 @@
        "Name: charges, dtype: float64"
       ]
      },
-     "execution_count": 4,
+     "execution_count": 7,
      "metadata": {},
      "output_type": "execute_result"
     }
@@ -112,7 +112,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 5,
+   "execution_count": 8,
    "id": "ba5f1c66-74d6-4879-9752-ac6636659ffb",
    "metadata": {},
    "outputs": [
@@ -154,7 +154,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 6,
+   "execution_count": 9,
    "id": "845711f4-3e10-4eef-b07f-ed9db506c76f",
    "metadata": {},
    "outputs": [
@@ -214,7 +214,7 @@
        "yes     32050.231832  34456.34845  63770.42801"
       ]
      },
-     "execution_count": 6,
+     "execution_count": 9,
      "metadata": {},
      "output_type": "execute_result"
     }
@@ -227,7 +227,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 7,
+   "execution_count": 10,
    "id": "0c500765-628d-4904-8590-a9a6b9c38ed5",
    "metadata": {},
    "outputs": [
@@ -249,7 +249,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 8,
+   "execution_count": 11,
    "id": "7ea6c27b-d363-4992-8d71-2c04d4feb422",
    "metadata": {},
    "outputs": [
@@ -288,7 +288,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 9,
+   "execution_count": 12,
    "id": "0b46a936-2f8e-42d3-90fc-800b222bd054",
    "metadata": {},
    "outputs": [
@@ -328,7 +328,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 10,
+   "execution_count": 13,
    "id": "6a65c7fe-cf94-413a-b757-101589d8ed40",
    "metadata": {},
    "outputs": [],
@@ -340,7 +340,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 11,
+   "execution_count": 14,
    "id": "66b6cc86-c054-4229-bb75-454a4aa38e56",
    "metadata": {},
    "outputs": [
@@ -363,7 +363,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 12,
+   "execution_count": 15,
    "id": "bed57ede-5c2f-4f55-a77f-a8e700d1c157",
    "metadata": {},
    "outputs": [
@@ -382,7 +382,7 @@
        "Name: charges, dtype: float64"
       ]
      },
-     "execution_count": 12,
+     "execution_count": 15,
      "metadata": {},
      "output_type": "execute_result"
     }
@@ -424,7 +424,7 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 13,
+   "execution_count": 16,
    "id": "e1478629-2d77-4cf5-a3a3-103b28f3f9dd",
    "metadata": {},
    "outputs": [
